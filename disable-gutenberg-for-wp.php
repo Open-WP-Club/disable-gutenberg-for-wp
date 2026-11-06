@@ -1,6 +1,7 @@
 <?php
 /**
  * Plugin Name: Disable Gutenberg for WP
+ * Tested up to: 7.1.4
  * Plugin URI: https://github.com/Open-WP-Club/disable-gutenberg-for-wp
  * Description: Enable or disable Gutenberg editor for specific post types in WordPress. Perfect for sites where you want to use Classic Editor for selected content while keeping Gutenberg for others.
  * Version: 1.0.0

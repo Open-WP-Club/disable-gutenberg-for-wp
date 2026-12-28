@@ -10,8 +10,8 @@ Enable or disable Gutenberg editor for specific post types in WordPress. Perfect
 
 ## Requirements
 
-- WordPress 6.0 or higher
-- PHP 7.4 or higher
+- WordPress 6.8 or higher
+- PHP 8.2 or higher
 
 ## Installation
 
@@ -85,8 +85,8 @@ Yes, the plugin works on multisite installations. It needs to be activated per s
 
 ## Compatibility
 
-- WordPress 6.0+
-- PHP 7.4+
+- WordPress 6.8+
+- PHP 8.2+
 - Multisite compatible
 - Works with all themes
 - Compatible with popular page builders

@@ -108,6 +108,15 @@ foreach ( $post_types as $post_type ) {
 								<?php esc_html_e( 'No public post types found.', 'disable-gutenberg-for-wp' ); ?>
 							</p>
 						<?php endif; ?>
+
+						<div class="dgwp-post-types-section">
+							<h3 class="dgwp-section-title"><?php esc_html_e( 'Uninstall', 'disable-gutenberg-for-wp' ); ?></h3>
+							<label>
+								<input type="checkbox" name="dgwp_keep_data" value="yes" <?php checked( 'yes', get_option( 'dgwp_keep_data' ) ); ?> />
+								<?php esc_html_e( 'Keep data when the plugin is deleted', 'disable-gutenberg-for-wp' ); ?>
+							</label>
+							<p class="description"><?php esc_html_e( 'When unticked, deleting the plugin from the Plugins screen also removes its settings and data.', 'disable-gutenberg-for-wp' ); ?></p>
+						</div>
 					</div>
 
 					<div class="dgwp-card-footer">

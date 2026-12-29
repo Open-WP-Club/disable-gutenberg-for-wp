@@ -1,27 +1,37 @@
 <?php
 /**
- * Uninstall script for Disable Gutenberg for WP
+ * Runs when the plugin is deleted from the Plugins screen: removes its
+ * settings and data, unless "Keep data when the plugin is deleted" is ticked
+ * in its settings. On multisite every site is cleaned up.
  *
- * @package DisableGutenbergForWP
+ * @package Disable_Gutenberg_For_WP
  */
 
-// Exit if accessed directly or not called by WordPress.
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	exit;
 }
 
-// Delete plugin options.
-delete_option( 'dgwp_disabled_post_types' );
-
-// For multisite installations, delete options from all sites.
-if ( is_multisite() ) {
+/**
+ * Remove the plugin's data from the current site.
+ */
+function dgwp_uninstall_site() {
 	global $wpdb;
 
-	$blog_ids = $wpdb->get_col( "SELECT blog_id FROM {$wpdb->blogs}" );
+	if ( 'yes' === get_option( 'dgwp_keep_data' ) ) {
+		return;
+	}
 
-	foreach ( $blog_ids as $blog_id ) {
-		switch_to_blog( $blog_id );
-		delete_option( 'dgwp_disabled_post_types' );
+	delete_option( 'dgwp_disabled_post_types' );
+
+	delete_option( 'dgwp_keep_data' );
+}
+
+if ( is_multisite() ) {
+	foreach ( get_sites( array( 'fields' => 'ids', 'number' => 0 ) ) as $dgwp_site_id ) {
+		switch_to_blog( $dgwp_site_id );
+		dgwp_uninstall_site();
 		restore_current_blog();
 	}
+} else {
+	dgwp_uninstall_site();
 }

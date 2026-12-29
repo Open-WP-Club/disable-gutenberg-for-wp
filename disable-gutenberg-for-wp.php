@@ -119,6 +119,15 @@ class Disable_Gutenberg_For_WP {
 				'default'           => array(),
 			)
 		);
+		register_setting(
+			'dgwp_settings_group',
+			'dgwp_keep_data',
+			array(
+				'type'              => 'string',
+				'default'           => 'no',
+				'sanitize_callback' => static fn( $value ) => 'yes' === $value ? 'yes' : 'no',
+			)
+		);
 	}
 
 	/**

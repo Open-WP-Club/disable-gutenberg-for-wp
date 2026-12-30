@@ -240,6 +240,8 @@ class Disable_Gutenberg_For_WP {
 	 * Display admin notices.
 	 */
 	public function display_admin_notices() {
+		// These query args only pick which notice to show, so no nonce is needed.
+		// phpcs:disable WordPress.Security.NonceVerification.Recommended
 		if ( ! isset( $_GET['page'] ) || 'disable-gutenberg-for-wp' !== $_GET['page'] ) {
 			return;
 		}
@@ -259,6 +261,7 @@ class Disable_Gutenberg_For_WP {
 			</div>
 			<?php
 		}
+		// phpcs:enable WordPress.Security.NonceVerification.Recommended
 	}
 
 	/**
@@ -269,7 +272,7 @@ class Disable_Gutenberg_For_WP {
 			return;
 		}
 
-		if ( ! isset( $_POST['dgwp_reset_nonce'] ) || ! wp_verify_nonce( $_POST['dgwp_reset_nonce'], 'dgwp_reset_settings' ) ) {
+		if ( ! isset( $_POST['dgwp_reset_nonce'] ) || ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['dgwp_reset_nonce'] ) ), 'dgwp_reset_settings' ) ) {
 			wp_die( esc_html__( 'Security check failed.', 'disable-gutenberg-for-wp' ) );
 		}
 

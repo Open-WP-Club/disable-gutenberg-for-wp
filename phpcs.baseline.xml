@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpcs-baseline version="3.13.6">
+<violation file="disable-gutenberg-for-wp.php" sniff="Universal.Files.SeparateFunctionsFromOO.Mixed" signature="656fb3b85acdc36c221451e2091c2e28b72385f3"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Files.FileName.InvalidClassFileName" signature="3d54fbc170cb22072be380291f59cb1031f54870"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Security.NonceVerification.Recommended" signature="01002f3a5b7639265dcfb7caa7f12d469dae1a61"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Security.NonceVerification.Recommended" signature="60c18cd02e68fcdb3023b52e8361a4350b1b08a9"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Security.NonceVerification.Recommended" signature="7c291f929f672a22c888059cdc11a1486782f68f"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Security.ValidatedSanitizedInput.InputNotSanitized" signature="469fc5eb8418fc6fc44ba962fd1cdfd64624fdab"/>
+<violation file="disable-gutenberg-for-wp.php" sniff="WordPress.Security.ValidatedSanitizedInput.MissingUnslash" signature="469fc5eb8418fc6fc44ba962fd1cdfd64624fdab"/>
+<violation file="includes/admin-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="1e3492bfb63934b4727288fcc16770f92ea13814"/>
+<violation file="includes/admin-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="2e0020deb00241b17bdb74ca1a72edefa267b099"/>
+<violation file="includes/admin-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="a0b7f565629d08a3d7e0489853909837165df625"/>
+<violation file="includes/admin-page.php" sniff="WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound" signature="c61c8b644cbeb2e802067718d7fdd71244dc96be"/>
+<violation file="includes/admin-page.php" sniff="WordPress.WP.GlobalVariablesOverride.Prohibited" signature="7aeb23e0b408dcdc7ebace378515e8f7d37d30bd"/>
+<violation file="includes/admin-page.php" sniff="WordPress.WP.GlobalVariablesOverride.Prohibited" signature="9ebdf83f49f77d7d0ffaf6689a2778c689c6c83e"/>
+<violation file="includes/admin-page.php" sniff="WordPress.WP.GlobalVariablesOverride.Prohibited" signature="a71953e52ab88c57bfbe7a64b24667a8ea8ed614"/>
+</phpcs-baseline>
+

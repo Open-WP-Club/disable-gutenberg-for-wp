@@ -1,0 +1,19 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Variable \$disabled_post_types might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/admin-page.php
+
+		-
+			message: '#^Variable \$post_types might not be defined\.$#'
+			identifier: variable.undefined
+			count: 1
+			path: includes/admin-page.php
+
+		-
+			message: '#^Variable \$this might not be defined\.$#'
+			identifier: variable.undefined
+			count: 2
+			path: includes/admin-page.php

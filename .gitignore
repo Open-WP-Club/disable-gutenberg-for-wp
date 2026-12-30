@@ -24,3 +24,7 @@ node_modules/
 
 # OS generated files
 Thumbs.db
+coverage/
+.phpunit.cache/
+.phpunit.result.cache
+composer.lock
